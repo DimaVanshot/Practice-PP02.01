@@ -1,0 +1,236 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\korol\\Desktop\\bakanov\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FDB32175-DB97-4506-97B7-951CC0EBADFB}|bakanov\\bakanov.csproj|c:\\users\\korol\\desktop\\bakanov\\bakanov\\partnerwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FDB32175-DB97-4506-97B7-951CC0EBADFB}|bakanov\\bakanov.csproj|solutionrelative:bakanov\\partnerwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDB32175-DB97-4506-97B7-951CC0EBADFB}|bakanov\\bakanov.csproj|C:\\Users\\korol\\Desktop\\bakanov\\bakanov\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FDB32175-DB97-4506-97B7-951CC0EBADFB}|bakanov\\bakanov.csproj|solutionrelative:bakanov\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDB32175-DB97-4506-97B7-951CC0EBADFB}|bakanov\\bakanov.csproj|C:\\Users\\korol\\Desktop\\bakanov\\bakanov\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDB32175-DB97-4506-97B7-951CC0EBADFB}|bakanov\\bakanov.csproj|solutionrelative:bakanov\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{107297A6-9A49-42DA-8A62-6FE6B1699F0E}|ClassLibrary1\\ClassLibrary1.csproj|C:\\Users\\korol\\Desktop\\bakanov\\classlibrary1\\classdiagram1.cd||{59B0B277-7DDF-4E36-A3ED-02DAC5B9E2FA}|",
+      "RelativeMoniker": "D:0:0:{107297A6-9A49-42DA-8A62-6FE6B1699F0E}|ClassLibrary1\\ClassLibrary1.csproj|solutionrelative:classlibrary1\\classdiagram1.cd||{59B0B277-7DDF-4E36-A3ED-02DAC5B9E2FA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{107297A6-9A49-42DA-8A62-6FE6B1699F0E}|ClassLibrary1\\ClassLibrary1.csproj|C:\\Users\\korol\\Desktop\\bakanov\\classlibrary1\\iprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{107297A6-9A49-42DA-8A62-6FE6B1699F0E}|ClassLibrary1\\ClassLibrary1.csproj|solutionrelative:classlibrary1\\iprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{107297A6-9A49-42DA-8A62-6FE6B1699F0E}|ClassLibrary1\\ClassLibrary1.csproj|C:\\Users\\korol\\Desktop\\bakanov\\classlibrary1\\profile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{107297A6-9A49-42DA-8A62-6FE6B1699F0E}|ClassLibrary1\\ClassLibrary1.csproj|solutionrelative:classlibrary1\\profile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{107297A6-9A49-42DA-8A62-6FE6B1699F0E}|ClassLibrary1\\ClassLibrary1.csproj|C:\\Users\\korol\\Desktop\\bakanov\\classlibrary1\\partner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{107297A6-9A49-42DA-8A62-6FE6B1699F0E}|ClassLibrary1\\ClassLibrary1.csproj|solutionrelative:classlibrary1\\partner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{107297A6-9A49-42DA-8A62-6FE6B1699F0E}|ClassLibrary1\\ClassLibrary1.csproj|C:\\Users\\korol\\Desktop\\bakanov\\classlibrary1\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{107297A6-9A49-42DA-8A62-6FE6B1699F0E}|ClassLibrary1\\ClassLibrary1.csproj|solutionrelative:classlibrary1\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDB32175-DB97-4506-97B7-951CC0EBADFB}|bakanov\\bakanov.csproj|C:\\Users\\korol\\Desktop\\bakanov\\bakanov\\partnerwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDB32175-DB97-4506-97B7-951CC0EBADFB}|bakanov\\bakanov.csproj|solutionrelative:bakanov\\partnerwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7F3E02A-26A8-4CD1-96D0-396CA7046259}|ClassLibrary1Tests\\ClassLibrary1Tests.csproj|C:\\Users\\korol\\Desktop\\bakanov\\classlibrary1tests\\profiletests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7F3E02A-26A8-4CD1-96D0-396CA7046259}|ClassLibrary1Tests\\ClassLibrary1Tests.csproj|solutionrelative:classlibrary1tests\\profiletests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{107297A6-9A49-42DA-8A62-6FE6B1699F0E}|ClassLibrary1\\ClassLibrary1.csproj|C:\\Users\\korol\\Desktop\\bakanov\\classlibrary1\\partnertype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{107297A6-9A49-42DA-8A62-6FE6B1699F0E}|ClassLibrary1\\ClassLibrary1.csproj|solutionrelative:classlibrary1\\partnertype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{107297A6-9A49-42DA-8A62-6FE6B1699F0E}|ClassLibrary1\\ClassLibrary1.csproj|C:\\Users\\korol\\Desktop\\bakanov\\classlibrary1\\applicationcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{107297A6-9A49-42DA-8A62-6FE6B1699F0E}|ClassLibrary1\\ClassLibrary1.csproj|solutionrelative:classlibrary1\\applicationcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{107297A6-9A49-42DA-8A62-6FE6B1699F0E}|ClassLibrary1\\ClassLibrary1.csproj|C:\\Users\\korol\\Desktop\\bakanov\\classlibrary1\\partnerproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{107297A6-9A49-42DA-8A62-6FE6B1699F0E}|ClassLibrary1\\ClassLibrary1.csproj|solutionrelative:classlibrary1\\partnerproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\korol\\Desktop\\bakanov\\ClassLibrary1\\Product.cs",
+              "RelativeDocumentMoniker": "ClassLibrary1\\Product.cs",
+              "ToolTip": "C:\\Users\\korol\\Desktop\\bakanov\\ClassLibrary1\\Product.cs",
+              "RelativeToolTip": "ClassLibrary1\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T12:17:51.04Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IProfile.cs",
+              "DocumentMoniker": "C:\\Users\\korol\\Desktop\\bakanov\\ClassLibrary1\\IProfile.cs",
+              "RelativeDocumentMoniker": "ClassLibrary1\\IProfile.cs",
+              "ToolTip": "C:\\Users\\korol\\Desktop\\bakanov\\ClassLibrary1\\IProfile.cs",
+              "RelativeToolTip": "ClassLibrary1\\IProfile.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABIAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T11:23:29.988Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PartnerWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\korol\\Desktop\\bakanov\\bakanov\\PartnerWindow.xaml",
+              "RelativeDocumentMoniker": "bakanov\\PartnerWindow.xaml",
+              "ToolTip": "C:\\Users\\korol\\Desktop\\bakanov\\bakanov\\PartnerWindow.xaml",
+              "RelativeToolTip": "bakanov\\PartnerWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-14T13:27:33.286Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\korol\\Desktop\\bakanov\\bakanov\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "bakanov\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\korol\\Desktop\\bakanov\\bakanov\\MainWindow.xaml",
+              "RelativeToolTip": "bakanov\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-14T12:15:19.726Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PartnerWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\korol\\Desktop\\bakanov\\bakanov\\PartnerWindow.xaml.cs",
+              "RelativeDocumentMoniker": "bakanov\\PartnerWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\korol\\Desktop\\bakanov\\bakanov\\PartnerWindow.xaml.cs",
+              "RelativeToolTip": "bakanov\\PartnerWindow.xaml.cs",
+              "ViewState": "AgIAANAAAAAAAAAAAAAUwHEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T13:27:56.44Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Profile.cs",
+              "DocumentMoniker": "C:\\Users\\korol\\Desktop\\bakanov\\ClassLibrary1\\Profile.cs",
+              "RelativeDocumentMoniker": "ClassLibrary1\\Profile.cs",
+              "ToolTip": "C:\\Users\\korol\\Desktop\\bakanov\\ClassLibrary1\\Profile.cs",
+              "RelativeToolTip": "ClassLibrary1\\Profile.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAFwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T12:21:35.68Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\korol\\Desktop\\bakanov\\bakanov\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "bakanov\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\korol\\Desktop\\bakanov\\bakanov\\MainWindow.xaml.cs",
+              "RelativeToolTip": "bakanov\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAFEAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T12:15:19.324Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ClassDiagram1.cd",
+              "DocumentMoniker": "C:\\Users\\korol\\Desktop\\bakanov\\ClassLibrary1\\ClassDiagram1.cd",
+              "RelativeDocumentMoniker": "ClassLibrary1\\ClassDiagram1.cd",
+              "ToolTip": "C:\\Users\\korol\\Desktop\\bakanov\\ClassLibrary1\\ClassDiagram1.cd",
+              "RelativeToolTip": "ClassLibrary1\\ClassDiagram1.cd",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000463|",
+              "WhenOpened": "2026-03-15T12:43:57.889Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Partner.cs",
+              "DocumentMoniker": "C:\\Users\\korol\\Desktop\\bakanov\\ClassLibrary1\\Partner.cs",
+              "RelativeDocumentMoniker": "ClassLibrary1\\Partner.cs",
+              "ToolTip": "C:\\Users\\korol\\Desktop\\bakanov\\ClassLibrary1\\Partner.cs",
+              "RelativeToolTip": "ClassLibrary1\\Partner.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T12:16:36.949Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ProfileTests.cs",
+              "DocumentMoniker": "C:\\Users\\korol\\Desktop\\bakanov\\ClassLibrary1Tests\\ProfileTests.cs",
+              "RelativeDocumentMoniker": "ClassLibrary1Tests\\ProfileTests.cs",
+              "ToolTip": "C:\\Users\\korol\\Desktop\\bakanov\\ClassLibrary1Tests\\ProfileTests.cs",
+              "RelativeToolTip": "ClassLibrary1Tests\\ProfileTests.cs",
+              "ViewState": "AgIAAJ4AAAAAAAAAAAAUwOYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T11:22:39.288Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PartnerProduct.cs",
+              "DocumentMoniker": "C:\\Users\\korol\\Desktop\\bakanov\\ClassLibrary1\\PartnerProduct.cs",
+              "RelativeDocumentMoniker": "ClassLibrary1\\PartnerProduct.cs",
+              "ToolTip": "C:\\Users\\korol\\Desktop\\bakanov\\ClassLibrary1\\PartnerProduct.cs",
+              "RelativeToolTip": "ClassLibrary1\\PartnerProduct.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T12:18:07.845Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PartnerType.cs",
+              "DocumentMoniker": "C:\\Users\\korol\\Desktop\\bakanov\\ClassLibrary1\\PartnerType.cs",
+              "RelativeDocumentMoniker": "ClassLibrary1\\PartnerType.cs",
+              "ToolTip": "C:\\Users\\korol\\Desktop\\bakanov\\ClassLibrary1\\PartnerType.cs",
+              "RelativeToolTip": "ClassLibrary1\\PartnerType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T12:15:46.638Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ApplicationContext.cs",
+              "DocumentMoniker": "C:\\Users\\korol\\Desktop\\bakanov\\ClassLibrary1\\ApplicationContext.cs",
+              "RelativeDocumentMoniker": "ClassLibrary1\\ApplicationContext.cs",
+              "ToolTip": "C:\\Users\\korol\\Desktop\\bakanov\\ClassLibrary1\\ApplicationContext.cs",
+              "RelativeToolTip": "ClassLibrary1\\ApplicationContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T12:18:43.973Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

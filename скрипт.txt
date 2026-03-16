@@ -1,0 +1,69 @@
+create role app login password '123456789';
+
+create database bakanov owner app;
+
+\c bakanov
+
+\c - app
+
+create schema authorization app;
+
+ALTER ROLE app SET search_path TO app;
+
+CREATE TABLE "PartnerTypes" (
+    "Id" SERIAL PRIMARY KEY,
+    "TypeName" text
+);
+
+CREATE TABLE "Products" (
+    "Id" SERIAL PRIMARY KEY,
+    "Name" text,
+    "Article" text,
+    "MinPrice" numeric NOT NULL
+);
+
+CREATE TABLE "Partners" (
+    "Id" SERIAL PRIMARY KEY,
+    "PartnerTypeId" integer NOT NULL REFERENCES "PartnerTypes"("Id") ON DELETE CASCADE,
+    "Name" text,
+    "DirectorName" text,
+    "Email" text,
+    "Phone" text,
+    "Address" text,
+    "Rating" integer NOT NULL
+);
+
+CREATE TABLE "PartnerProducts" (
+    "Id" SERIAL PRIMARY KEY,
+    "PartnerId" integer NOT NULL REFERENCES "Partners"("Id") ON DELETE CASCADE,
+    "ProductId" integer NOT NULL REFERENCES "Products"("Id") ON DELETE CASCADE,
+    "Quantity" integer NOT NULL,
+    "SaleDate" timestamp without time zone NOT NULL
+);
+
+INSERT INTO "PartnerTypes" ("TypeName") VALUES 
+('ЗАО'), ('ООО'), ('ПАО'), ('ИП');
+
+INSERT INTO "Products" ("Name", "Article", "MinPrice") VALUES 
+('Ламинат Дуб', 'L-001', 1500.00),
+('Паркет Ясень', 'P-002', 3500.00),
+('Линолеум Коммерческий', 'L-003', 850.00),
+('Ковролин Офисный', 'K-004', 1200.00),
+('Плинтус ПВХ', 'PL-005', 150.00);
+
+INSERT INTO "Partners" ("PartnerTypeId", "Name", "DirectorName", "Email", "Phone", "Address", "Rating") VALUES 
+(4, 'ИП Сидоров', 'Сидоров А.А.', 'sidorov@mail.ru', '+7 900 111 22 33', 'г. Самара, ул. Новая, 12', 5),
+(2, 'Ремонт и Точка', 'Петров П.П.', 'contact@remont.ru', '+7 999 888 77 66', 'г. Казань, ул. Баумана, 5', 8),
+(1, 'База Строитель', 'Иванов И.И.', 'info@baza.ru', '+7 223 322 22 32', 'г. Москва, ул. Ленина, 1', 10),
+(3, 'СтройГрупп', 'Смирнов В.В.', 'corp@stroy.ru', '+7 495 123 45 67', 'г. Санкт-Петербург, Невский пр-т, 100', 10),
+(2, 'МастерДом', 'Кузнецов Д.Д.', 'master@dom.ru', '+7 800 555 35 35', 'г. Екатеринбург, ул. Мира, 42', 2);
+
+INSERT INTO "PartnerProducts" ("PartnerId", "ProductId", "Quantity", "SaleDate") VALUES 
+(1, 1, 5000, '2026-01-15 10:00:00'),
+(2, 3, 10000, '2025-03-20 14:30:00'),
+(2, 5, 15000, '2025-06-11 09:15:00'),
+(3, 1, 50000, '2025-11-01 11:00:00'),
+(3, 2, 30000, '2023-02-14 16:45:00'),
+(3, 4, 20000, '2023-08-22 12:20:00'),
+(4, 2, 200000, '2022-05-10 10:00:00'),
+(4, 3, 150000, '2024-10-05 15:00:00');
